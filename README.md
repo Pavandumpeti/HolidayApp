@@ -1,16 +1,47 @@
-# React + Vite
+# 🧳 Holiday Package & Flight Listing Interface
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A ReactJS-based holiday package booking interface inspired by the provided Gogaga design reference.  
+This project focuses on accurate UI implementation, reusable components, and realistic interactions using mock data.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Overview
 
-## React Compiler
+The interface includes:
+- Sidebar navigation
+- Holiday & package selection tabs
+- Search and filter section
+- Route information
+- Fare summary banner
+- Departure & return flight listings
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+Designed to closely match the reference UI with clean spacing, alignment, and card-based layout.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Features
+
+- Sidebar navigation with grouped menu items  
+- Indian / International holiday tabs  
+- Package with flights / without flights toggle  
+- Destination, date, passenger & hotel filters  
+- Add-ons (Lunch / Dinner) selection  
+- Route and travel date display  
+- Dynamic fare summary  
+- Selectable flight cards (departure & return)  
+- Desktop-first, scalable UI structure  
+
+---
+
+## 🛠 Tech Stack
+
+- ReactJS
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Mock data (no backend APIs)
+
+---
+
+## 📁 Project Structure
+
